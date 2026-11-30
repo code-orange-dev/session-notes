@@ -31,7 +31,7 @@ The website version has four mini-games: set your change and watch where the fee
 
 ## Highlights
 
-Round two of the discussion: everyone answered the six week 2 questions around the table, Socratic seminar style. Then Alex shared his screen and we did the week 3 exercises together.
+Round two of the discussion: everyone answered the six week 2 questions around the table, Socratic seminar style. Then Alex shared the screen and we did the week 3 exercises together.
 
 ### 1. The life of a payment
 
