@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" font-family="Inter,Arial,sans-serif">
+<rect width="800" height="250" rx="16" fill="#0A0A0A"/>
+<text x="400" y="36" fill="#F7931A" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="2">TWO BLOCKS AT ONCE, ONE WINNER</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#F7931A"/></marker></defs>
+<g font-size="18" font-weight="800" text-anchor="middle">
+<rect x="40" y="105" width="110" height="56" rx="10" fill="#1a1a1a" stroke="#F7931A"/><text x="95" y="139" fill="#fff">999</text>
+<rect x="250" y="60" width="130" height="56" rx="10" fill="#1a1a1a" stroke="#666" stroke-dasharray="5 4"/><text x="315" y="94" fill="#999">1000a</text>
+<rect x="250" y="150" width="130" height="56" rx="10" fill="#1a1a1a" stroke="#F7931A"/><text x="315" y="184" fill="#fff">1000b</text>
+<rect x="470" y="150" width="130" height="56" rx="10" fill="#3a2408" stroke="#F7931A"/><text x="535" y="184" fill="#fff">1001</text>
+</g>
+<g stroke-width="3"><path d="M152 125L246 92" stroke="#666" marker-end="url(#a)"/><path d="M152 140L246 175" stroke="#F7931A" marker-end="url(#a)"/><path d="M382 178H466" stroke="#F7931A" marker-end="url(#a)"/></g>
+<g font-size="13" fill="#bbb"><text x="395" y="84">stale: its transactions go back to the mempool</text><text x="620" y="173">most work wins,</text><text x="620" y="192">everyone switches</text></g>
+</svg>
