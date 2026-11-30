@@ -6,9 +6,9 @@
 **Series:** Decoding Bitcoin, a free 10-week study cohort (every Monday until 18 January 2027)  
 **Read on the website (with 4 mini-games and 6 badges):** https://codeorange.dev/session-notes/2026-11-30-decoding-bitcoin-week-3
 
-![Decoding Bitcoin week 3: how a transaction lives](img/2026-11-30-decoding-bitcoin-week-3.jpg)
+[![Watch the recording: Decoding Bitcoin week 3](img/2026-11-30-decoding-bitcoin-week-3.jpg)](https://www.youtube.com/watch?v=uO9IdDEhZf8)
 
-▶ **Recording:** coming soon on YouTube.
+▶ **[Watch the full recording on YouTube](https://www.youtube.com/watch?v=uO9IdDEhZf8)** (about 90 min)
 
 > **TL;DR**
 > - A payment's life: your wallet builds and signs it, nodes check it and pass it on, it waits in the mempool, a miner puts it in a block. One block is one confirmation; big payments wait for more.
