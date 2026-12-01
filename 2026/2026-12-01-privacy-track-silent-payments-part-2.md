@@ -5,9 +5,9 @@
 **Hosts:** Razor (deep dive and quiz) and keypleb, with a live demo of TxProbe by Muchai
 **Read on the website (with 4 mini-games, a Q&A and 6 badges):** https://codeorange.dev/session-notes/2026-12-01-privacy-track-silent-payments-part-2
 
-![Silent Payments part 2](img/2026-12-01-privacy-track-silent-payments-part-2.jpg)
+[![Watch the recording: Silent Payments part 2](img/2026-12-01-privacy-track-silent-payments-part-2.jpg)](https://www.youtube.com/watch?v=2b5FRV0B2kQ)
 
-▶ **Recording coming soon on [YouTube](https://www.youtube.com/@CodeOrangeDevSchool).**
+▶ **[Watch the full recording on YouTube](https://www.youtube.com/watch?v=2b5FRV0B2kQ)** (about 82 min)
 
 > **New here?** A normal address is a public inbox: anyone can look up every payment it got. A silent payment address (`sp1...`) can be posted anywhere, and every payment lands on a brand new address. The catch: nobody tells your wallet where to look, so it has to search the blockchain. That search, *scanning*, is what this session is about.
 
@@ -20,29 +20,29 @@
 <details>
 <summary>Chapters (times taken from the transcript, may be slightly off)</summary>
 
-- 00:00 Welcome and the plan: three live silent payments
-- 02:51 Why Bitcoin needs privacy
-- 06:16 Which wallets support silent payments?
-- 08:32 BOSS Challenge: Razor's story
-- 10:37 Live demo: sending silent payments from Cake Wallet
-- 13:02 Inputs, outputs and change on mempool.space
-- 16:06 "Where is my payment?" The receiver's side
-- 22:01 Muchai's TxProbe: a transaction through a chain analyst's eyes
-- 26:11 Spotting change: round amounts and the bigger output
-- 29:50 Fiat matching, and why you should add random sats
-- 31:48 Razor's deep dive: recap of part 1
-- 39:04 Indexers and scanners: why scanning is slow
-- 40:13 Scan key vs spend key
-- 41:57 What a first scan costs: 250,000 blocks, 15 GB
-- 44:58 Q&A: does a second wallet have to scan again?
-- 47:37 Tweak data: what an indexer precomputes
-- 52:26 Four ways to scan, and their trade-offs
-- 56:02 BlindBit Oracle, Frigate and GPU scanning
-- 1:02:21 Can you trust the indexer?
-- 1:03:01 The project map: where to contribute
-- 1:04:15 Quiz
-- 1:17:52 Where to start: Shroud indexer, BDK-SP
-- 1:19:35 Wrap-up and what's next
+- [00:00](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=0s) Welcome and the plan: three live silent payments
+- [02:51](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=171s) Why Bitcoin needs privacy
+- [06:16](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=376s) Which wallets support silent payments?
+- [08:32](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=512s) BOSS Challenge: Razor's story
+- [10:37](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=637s) Live demo: sending silent payments from Cake Wallet
+- [13:02](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=782s) Inputs, outputs and change on mempool.space
+- [16:06](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=966s) "Where is my payment?" The receiver's side
+- [22:01](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=1321s) Muchai's TxProbe: a transaction through a chain analyst's eyes
+- [26:11](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=1571s) Spotting change: round amounts and the bigger output
+- [29:50](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=1790s) Fiat matching, and why you should add random sats
+- [31:48](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=1908s) Razor's deep dive: recap of part 1
+- [39:04](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=2344s) Indexers and scanners: why scanning is slow
+- [40:13](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=2413s) Scan key vs spend key
+- [41:57](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=2517s) What a first scan costs: 250,000 blocks, 15 GB
+- [44:58](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=2698s) Q&A: does a second wallet have to scan again?
+- [47:37](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=2857s) Tweak data: what an indexer precomputes
+- [52:26](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=3146s) Four ways to scan, and their trade-offs
+- [56:02](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=3362s) BlindBit Oracle, Frigate and GPU scanning
+- [1:02:21](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=3741s) Can you trust the indexer?
+- [1:03:01](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=3781s) The project map: where to contribute
+- [1:04:15](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=3855s) Quiz
+- [1:17:52](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=4672s) Where to start: Shroud indexer, BDK-SP
+- [1:19:35](https://www.youtube.com/watch?v=2b5FRV0B2kQ&t=4775s) Wrap-up and what's next
 
 </details>
 
