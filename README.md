@@ -10,6 +10,7 @@ Free to read, share and reuse (CC0).
 
 | Date | Session | Topic |
 |---|---|---|
+| 1 Dec | [Privacy Track](2026/2026-12-01-privacy-track-silent-payments-part-2.md) | Silent Payments part 2: indexers, scanners and how your wallet finds its bitcoin |
 | 30 Nov | [Decoding Bitcoin, week 3](2026/2026-11-30-decoding-bitcoin-week-3.md) | How a transaction lives: mempool, fees, reorgs |
 | 23 Nov | [Decoding Bitcoin, week 2](2026/2026-11-23-decoding-bitcoin-week-2.md) | From DigiCash to UTXOs: the first discussion round |
 | 18 Nov | [Agentic Engineering & Vibe Coding Workshop](2026/2026-11-18-agentic-engineering.md) | AI agents that pay in Bitcoin |

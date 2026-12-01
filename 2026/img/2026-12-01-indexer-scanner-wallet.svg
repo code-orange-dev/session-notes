@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="Inter, Helvetica, Arial, sans-serif">
+  <rect width="960" height="300" rx="18" fill="#0A0A0A"/>
+  <text x="32" y="44" fill="#F7931A" font-size="13" font-weight="700" letter-spacing="2">WHO DOES WHAT</text>
+  <text x="32" y="72" fill="#FFFFFF" font-size="20" font-weight="600">From the blockchain to your wallet: indexer, scanner, wallet</text>
+  <g font-size="14">
+    <rect x="32" y="100" width="186" height="140" rx="12" fill="#161616" stroke="#333"/>
+    <text x="48" y="128" fill="#fff" font-size="17" font-weight="700">Blockchain</text>
+    <text x="48" y="154" fill="#bbb">Every Taproot-era</text><text x="48" y="174" fill="#bbb">transaction</text>
+    <rect x="48" y="200" width="70" height="24" rx="12" fill="#2a2a2a"/><text x="60" y="217" fill="#999" font-size="12" font-weight="700">public</text>
+    <text x="228" y="176" fill="#F7931A" font-size="24">&#8594;</text>
+    <rect x="262" y="100" width="186" height="140" rx="12" fill="#161616" stroke="#333"/>
+    <text x="278" y="128" fill="#fff" font-size="17" font-weight="700">Indexer</text>
+    <text x="278" y="154" fill="#bbb">Computes the tweak</text><text x="278" y="174" fill="#bbb">data for each</text><text x="278" y="194" fill="#bbb">transaction</text>
+    <rect x="278" y="206" width="76" height="24" rx="12" fill="#2a2a2a"/><text x="290" y="223" fill="#999" font-size="12" font-weight="700">no keys</text>
+    <text x="458" y="176" fill="#F7931A" font-size="24">&#8594;</text>
+    <rect x="492" y="100" width="186" height="140" rx="12" fill="#161616" stroke="#F7931A"/>
+    <text x="508" y="128" fill="#fff" font-size="17" font-weight="700">Scanner</text>
+    <text x="508" y="154" fill="#bbb">Multiplies tweaks by</text><text x="508" y="174" fill="#bbb">your scan key, finds</text><text x="508" y="194" fill="#bbb">your outputs</text>
+    <rect x="508" y="206" width="84" height="24" rx="12" fill="#3a2508"/><text x="520" y="223" fill="#F7931A" font-size="12" font-weight="700">scan key</text>
+    <text x="688" y="176" fill="#F7931A" font-size="24">&#8594;</text>
+    <rect x="722" y="100" width="206" height="140" rx="12" fill="#161616" stroke="#F7931A"/>
+    <text x="738" y="128" fill="#fff" font-size="17" font-weight="700">Wallet</text>
+    <text x="738" y="154" fill="#bbb">Shows the payments</text><text x="738" y="174" fill="#bbb">and spends them</text>
+    <rect x="738" y="206" width="90" height="24" rx="12" fill="#3a2508"/><text x="750" y="223" fill="#F7931A" font-size="12" font-weight="700">spend key</text>
+  </g>
+  <text x="32" y="276" fill="#999" font-size="14" font-family="Menlo, monospace">shared secret = b_scan · (input_hash · A)   the part in brackets is the same for everyone</text>
+</svg>
