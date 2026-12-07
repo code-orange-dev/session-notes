@@ -6,9 +6,9 @@
 **Series:** Decoding Bitcoin, a free 10-week study cohort (every Monday until 18 January 2027)  
 **Read on the website (with 6 mini-games and 7 badges):** https://codeorange.dev/session-notes/2026-12-07-decoding-bitcoin-week-4
 
-![Decoding Bitcoin week 4](img/2026-12-07-decoding-bitcoin-week-4.jpg)
+[![Watch the recording: Decoding Bitcoin week 4](img/2026-12-07-decoding-bitcoin-week-4.jpg)](https://www.youtube.com/watch?v=fTcYIM-K1O8)
 
-▶ **Recording coming soon** (about 82 min)
+▶ **[Watch the full recording on YouTube](https://www.youtube.com/watch?v=fTcYIM-K1O8)** (about 82 min)
 
 > **TL;DR**
 > - Bitcoin writes most numbers **little-endian**: smallest byte first. Explorers also show txids byte-reversed. Flip pairs of hex characters, not single characters.
@@ -17,32 +17,32 @@
 > - Fee = fee rate × vsize. Our real example: 139 vB at 0.94 sat/vB = 131 sats. In 2016 someone mixed up the boxes and paid **291 BTC** in fees. There is no fee field to save you.
 
 <details>
-<summary>What we covered, minute by minute (timings from the transcript, may be slightly off)</summary>
+<summary>Jump to a chapter (timings from the transcript, may be slightly off)</summary>
 
-- 00:00 Welcome and the plan: six questions, three exercises
-- 02:48 Fedimint and ecash: coming to the Privacy Track on 15 December
-- 05:28 Why we are here: from study group to a Bitcoin job
-- 07:50 Q1: what is little-endian?
-- 10:24 Why should a developer care about byte order?
-- 12:37 Why little-endian at all? Networks, chips and the even/odd trick
-- 14:49 Razor: a txid is just bytes, not a number
-- 15:35 Q2: CompactSize, the counter that grows
-- 17:39 Four bytes for a version number?
-- 20:00 Q3: what SegWit moved into the witness
-- 23:17 Other upgrades like SegWit: soft forks, quantum, covenants
-- 28:54 Razor: malleability vs forgeability
-- 30:03 Q4: nLockTime, CLTV and CSV
-- 35:23 A dead man's switch for inheritance
-- 40:10 Q5: the SegWit marker and flag bytes
-- 43:05 Razor's puzzle: how is this a soft fork?
-- 52:49 Q6: txid vs wtxid
-- 55:44 Exercise 1: fee and fee rate of a real transaction
-- 1:00:38 Exercise 2: vsize, and why wallets suggest high fees
-- 1:03:06 How to turn sat/vB into a fee
-- 1:10:29 Exercise 3: the fee market changes all day
-- 1:12:14 The 291 BTC fee mistake of 2016
-- 1:16:47 Next: quantum and Bitcoin on Wednesday
-- 1:19:15 Share one thing you learned: TIL
+- [00:00](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=0s) Welcome and the plan: six questions, three exercises
+- [02:48](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=168s) Fedimint and ecash: coming to the Privacy Track on 15 December
+- [05:28](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=328s) Why we are here: from study group to a Bitcoin job
+- [07:50](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=470s) Q1: what is little-endian?
+- [10:24](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=624s) Why should a developer care about byte order?
+- [12:37](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=757s) Why little-endian at all? Networks, chips and the even/odd trick
+- [14:49](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=889s) Razor: a txid is just bytes, not a number
+- [15:35](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=935s) Q2: CompactSize, the counter that grows
+- [17:39](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=1059s) Four bytes for a version number?
+- [20:00](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=1200s) Q3: what SegWit moved into the witness
+- [23:17](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=1397s) Other upgrades like SegWit: soft forks, quantum, covenants
+- [28:54](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=1734s) Razor: malleability vs forgeability
+- [30:03](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=1803s) Q4: nLockTime, CLTV and CSV
+- [35:23](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=2123s) A dead man's switch for inheritance
+- [40:10](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=2410s) Q5: the SegWit marker and flag bytes
+- [43:05](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=2585s) Razor's puzzle: how is this a soft fork?
+- [52:49](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=3169s) Q6: txid vs wtxid
+- [55:44](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=3344s) Exercise 1: fee and fee rate of a real transaction
+- [1:00:38](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=3638s) Exercise 2: vsize, and why wallets suggest high fees
+- [1:03:06](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=3786s) How to turn sat/vB into a fee
+- [1:10:29](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=4229s) Exercise 3: the fee market changes all day
+- [1:12:14](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=4334s) The 291 BTC fee mistake of 2016
+- [1:16:47](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=4607s) Next: quantum and Bitcoin on Wednesday
+- [1:19:15](https://www.youtube.com/watch?v=fTcYIM-K1O8&t=4755s) Share one thing you learned: TIL
 
 </details>
 
