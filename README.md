@@ -10,7 +10,7 @@ Free to read, share and reuse (CC0).
 
 Every session, grouped by series like a playlist, newest first. The same playlists are on the website: https://codeorange.dev/session-notes
 
-- [Decoding Bitcoin](#decoding-bitcoin) (3 sessions)
+- [Decoding Bitcoin](#decoding-bitcoin) (4 sessions)
 - [Privacy Track](#privacy-track) (4 sessions)
 - [Code Review Club](#code-review-club) (2 sessions)
 - [Hands-on workshops](#hands-on-workshops) (3 sessions)
@@ -23,6 +23,7 @@ Our 10-week cohort through the Bitcoin protocol. One recap every Monday, week by
 
 | # | Date | Session | Topic |
 |---|---|---|---|
+| 4 | 7 Dec 2026 | [Decoding Bitcoin, week 4](2026/2026-12-07-decoding-bitcoin-week-4.md) | Inside a transaction: little-endian, SegWit, timelocks, fees |
 | 3 | 30 Nov 2026 | [Decoding Bitcoin, week 3](2026/2026-11-30-decoding-bitcoin-week-3.md) | How a transaction lives: mempool, fees, reorgs |
 | 2 | 23 Nov 2026 | [Decoding Bitcoin, week 2](2026/2026-11-23-decoding-bitcoin-week-2.md) | From DigiCash to UTXOs: the first discussion round |
 | 1 | 16 Nov 2026 | [Decoding Bitcoin, week 1](2026/2026-11-16-decoding-bitcoin-week-1.md) | How the cohort works: roadmap, certificate, dashboard, BOSS |
