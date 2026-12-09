@@ -6,9 +6,9 @@
 **Series:** Sovereign Bitcoiner Workshop
 **Read on the website (with 3 mini-games):** https://codeorange.dev/session-notes/2026-12-09-sovereign-bitcoiner-workshop
 
-![Can quantum break Bitcoin?](img/2026-12-09-sovereign-bitcoiner-workshop.jpg)
+[![Watch the recording: Can quantum break Bitcoin?](img/2026-12-09-sovereign-bitcoiner-workshop.jpg)](https://www.youtube.com/watch?v=tIxJzQ1w8FM)
 
-The recording (about 86 min) goes up on YouTube shortly.
+▶ **[Watch the full recording on YouTube](https://www.youtube.com/watch?v=tIxJzQ1w8FM)** (about 86 min)
 
 > **TL;DR**
 > - Nobody has shown a working attack on Bitcoin's keys. What changed is that the NSA (2 Dec 2026) told everyone to move to post-quantum cryptography as fast as possible, and its curve list leaves out Bitcoin's curve.
