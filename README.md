@@ -13,7 +13,7 @@ Every session, grouped by series like a playlist, newest first. The same playlis
 - [Decoding Bitcoin](#decoding-bitcoin) (4 sessions)
 - [Privacy Track](#privacy-track) (4 sessions)
 - [Code Review Club](#code-review-club) (2 sessions)
-- [Hands-on workshops](#hands-on-workshops) (3 sessions)
+- [Hands-on workshops](#hands-on-workshops) (4 sessions)
 - [AI & vibe coding](#ai--vibe-coding) (2 sessions)
 - [Bitcoin Reading Club](#bitcoin-reading-club) (1 session)
 
@@ -54,6 +54,7 @@ Self-custody, multisig and private messaging: workshops where you set things up 
 
 | # | Date | Session | Topic |
 |---|---|---|---|
+| 4 | 9 Dec 2026 | [Sovereign Bitcoiner Workshop](2026/2026-12-09-sovereign-bitcoiner-workshop.md) | Can quantum break Bitcoin? |
 | 3 | 11 Nov 2026 | [Sovereign Bitcoiner Workshop](2026/2026-11-11-sovereign-bitcoiner-workshop.md) | White Noise: private chats on Nostr |
 | 2 | 16 Oct 2026 | [Self-Custody Workshop](2026/2026-10-16-self-custody-workshop.md) | Build a multi-vendor multisig |
 | 1 | 14 Oct 2026 | [Sovereign Bitcoiner Workshop](2026/2026-10-14-sovereign-bitcoiner-workshop.md) | Why privacy matters |
