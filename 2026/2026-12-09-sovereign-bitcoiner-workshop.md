@@ -10,6 +10,39 @@
 
 ▶ **[Watch the full recording on YouTube](https://www.youtube.com/watch?v=tIxJzQ1w8FM)** (about 86 min)
 
+<details>
+<summary>Chapters (timings from the transcript, may be slightly off)</summary>
+
+- [00:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=0s) Opening poll: what do you think about quantum?
+- [04:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=240s) The rumours: lattice attack and the NSA advisory
+- [10:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=600s) The plan for the session
+- [11:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=660s) What post-quantum means, and why the date is unknown
+- [14:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=840s) How can you defend against a machine that doesn't exist yet?
+- [19:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=1140s) Is this Y2K all over again?
+- [22:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=1320s) The advisory does two things: post-quantum and curves
+- [24:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=1440s) Does the NSA say Bitcoin's curve is unsafe?
+- [30:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=1800s) The NIST post-quantum signatures
+- [32:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=1920s) Battle-tested vs new, and hybrid signatures
+- [37:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=2220s) Soft fork or hard fork?
+- [40:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=2400s) What you can do today
+- [42:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=2520s) xpubs, watch-only wallets and public servers
+- [48:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=2880s) Other deadlines: UK NCSC 2035
+- [49:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=2940s) What a broken curve means for websites and banks
+- [54:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=3240s) Can AI help or hurt?
+- [57:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=3420s) Single-sig, multisig and Taproot wallets
+- [58:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=3480s) Checking if your public key is exposed
+- [1:01:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=3660s) BIP 361: a readable intro
+- [1:02:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=3720s) The new proposal on Delving Bitcoin
+- [1:07:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=4020s) Pay-to-Merkle-Root explained
+- [1:09:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=4140s) The tripwire
+- [1:12:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=4320s) Advice for plebs
+- [1:14:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=4440s) Numbers, and experiments like Espresso
+- [1:17:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=4620s) BOSS Challenge, and Satoshi's coins
+- [1:21:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=4860s) Hourglass: rate-limiting old coins
+- [1:24:00](https://www.youtube.com/watch?v=tIxJzQ1w8FM&t=5040s) Wrap-up and what's next
+
+</details>
+
 > **TL;DR**
 > - Nobody has shown a working attack on Bitcoin's keys. What changed is that the NSA (2 Dec 2026) told everyone to move to post-quantum cryptography as fast as possible, and its curve list leaves out Bitcoin's curve.
 > - A quantum computer needs your public key. Most coins only show it when spent, so the exposed ones are P2PK, Taproot (P2TR) outputs, reused addresses and leaked xpubs.
