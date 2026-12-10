@@ -12,7 +12,7 @@ Every session, grouped by series like a playlist, newest first. The same playlis
 
 - [Decoding Bitcoin](#decoding-bitcoin) (4 sessions)
 - [Privacy Track](#privacy-track) (4 sessions)
-- [Code Review Club](#code-review-club) (2 sessions)
+- [Code Review Club](#code-review-club) (3 sessions)
 - [Hands-on workshops](#hands-on-workshops) (4 sessions)
 - [AI & vibe coding](#ai--vibe-coding) (2 sessions)
 - [Bitcoin Reading Club](#bitcoin-reading-club) (1 session)
@@ -45,6 +45,7 @@ We read real Bitcoin pull requests together and learn how open source review wor
 
 | # | Date | Session | Topic |
 |---|---|---|---|
+| 3 | 10 Dec 2026 | [Code Review Club](2026/2026-12-10-code-review-club.md) | A full node on your phone: Floresta and Utreexo |
 | 2 | 12 Nov 2026 | [Code Review Club](2026/2026-11-12-code-review-club.md) | Mesh networks (FIPS), address spam and Floresta |
 | 1 | 8 Oct 2026 | [Code Review Club](2026/2026-10-08-code-review-club.md) | Your first code review: Nostr and Peer Observer |
 
