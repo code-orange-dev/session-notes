@@ -63,7 +63,7 @@ Recording: about 93 minutes. The YouTube link will be added here once it is up.
 ### 1. Ecash in one picture
 
 - **Our first privacy tool that lives off the chain.** PayJoin and Silent Payments fix leaks on the blockchain. Ecash takes a different route: a mint holds the bitcoin and hands out signed notes. You pay by passing notes, almost instantly and with almost no fees. To stop a note being spent twice, the receiver hands it back to the mint, which checks it was never seen and swaps it for a fresh one.
-- **Three layers, three trade-offs.** On-chain: fees and waiting, you trust only the chain. Lightning: fast and cheap, but you manage channels. Ecash: instant, private, almost free, but you trust the mint (or a threshold of guardians). Razor's rule of thumb: savings on-chain, top up ecash monthly like pocket money. Obi's note: Fedimint holds real on-chain bitcoin, not Lightning, and the federation model makes it reasonable to hold more.
+- **Three layers, three trade-offs.** On-chain: fees and waiting, you trust only the chain. Lightning: fast and cheap, but you manage channels. Ecash: instant, private, almost free, but you trust the mint (or a threshold of guardians). Razor's rule of thumb: savings on-chain, top up ecash monthly like pocket money. The guests' correction: Fedimint holds real on-chain bitcoin and only talks to Lightning, and with no single mint holding the keys it is comfortable for larger amounts too.
 - **The carbon paper envelope.** Eric's analogy for blind signatures: seal a note ("the federation owes the bearer one bitcoin", plus a random serial) in an envelope lined with carbon paper. Hand the mint one bitcoin and the envelope. It signs the outside without seeing the serial, and the signature prints through. When the note comes back, the mint knows the signature is real but can't link it to the envelope. Every swap breaks the trail. Like an old bank check, a note is only final once it goes back to the mint.
 
 ### 2. From one mint to a federation
@@ -79,8 +79,33 @@ Recording: about 93 minutes. The YouTube link will be added here once it is up.
 
 - **Privacy is not a nice to have.** Obi ran the UK's longest running Bitcoin exchange, with full KYC, and told of customers held at gunpoint at home only because a company had to keep a database about them. A two-year US study by Cornell, the Bitcoin Policy Institute and Fedi found about two in three people want their financial data collected only with consent, with almost no gap between parties.
 - **Spread your sats.** Which federation should I join? Stop looking for one perfect basket: hold sats in several federations, all from one app. Receiving a tip already joins you to the sender's federation.
-- **Manifold, two ways to start a federation.** *Bring your own guardians* (launched the day before): your family, club or community picks the guardians, each running the Manifold app on a Start9 or Umbrel box. *Fedi verified guardians*: picked at random from people vetted ("peer badged") for years of community work, spread over five continents; nobody learns who they are. Setup takes minutes and about 20 to 30 dollars in sats. An unreliable guardian can be swapped out from the app.
-- **Internet first.** In Kibera, Kenya, Afribit shares one satellite or cable connection as Wi-Fi, sold as vouchers paid in bitcoin. Profits go to the community's group wallet; it already makes more than it spends and is growing from about a hundred people to over a thousand. Bitcoin Ekasi is doing the same in Mossel Bay, South Africa.
+- **Manifold, two ways to start a federation.** *Bring your own guardians* (launched the day before): your family, club or community picks the guardians, each running the Manifold app on a Start9 or Umbrel box. *Fedi verified guardians*: picked at random from people vetted ("peer badged") for years of community work, spread over five regions (Asia, Africa, Latin America, Europe, US); nobody learns who they are. Setup takes minutes and about 20 to 30 dollars in sats. An unreliable guardian can be swapped out from the app.
+- **Internet first.** Communities use grant funding to bring in one satellite or cable connection and share it as Wi-Fi, sold as vouchers paid in bitcoin. Afribit already runs this in Kibera, Kenya. Profits go to the community's group wallet; it already makes more than it spends and is growing from about a hundred people to over a thousand. Bitcoin Ekasi is doing the same in Mossel Bay, South Africa.
+
+## In their words
+
+Straight from the recording. Times come from the transcript and may be a few seconds off.
+
+> "Normally it would be totally crazy to do that. Why would I sign something that I don't know what I'm signing?"
+> Eric Sirion on blind signatures, 14:20
+
+> "If we can find a community that we can trust, then we can have some jointly held Bitcoin. We can give it any rules we want."
+> Eric Sirion, 20:04
+
+> "You do not want to be public about the fact that you're holding a large amount of value. [...] So privacy is not a nice to have."
+> Obi Nwosu, on running a KYC exchange, 48:37
+
+> "It is not a good idea to put all your eggs in one basket."
+> Obi Nwosu, 36:10
+
+> "So I want to make being trustworthy pay."
+> Obi Nwosu, on Fedi's network of trusted community leaders, 1:18:34
+
+> "We're not doing any of the custody. We have no ability to KYC them."
+> Obi Nwosu, asked what happens if a government demands KYC, 1:23:12
+
+> "It's so easy by now to build Fedimint wallets."
+> Eric Sirion, who built a desktop wallet in roughly 4 hours of hacking, 1:25:33
 
 ## Key takeaways
 
