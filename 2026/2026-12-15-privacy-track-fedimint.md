@@ -6,9 +6,9 @@
 **Guests:** Eric Sirion of Fedimint ([@EricSirion](https://x.com/EricSirion)) and Obi Nwosu of Fedi ([@obi](https://x.com/obi))  
 **Read on the website:** https://codeorange.dev/session-notes/2026-12-15-privacy-track-fedimint
 
-![Fedimint with Fedi: community custody](img/2026-12-15-privacy-track-fedimint.jpg)
+[![Watch the recording: Ecash and Fedimint](img/2026-12-15-privacy-track-fedimint.jpg)](https://www.youtube.com/watch?v=PtI_MMry1X8)
 
-Recording: about 93 minutes. The YouTube link will be added here once it is up.
+▶ **[Watch the full recording on YouTube](https://www.youtube.com/watch?v=PtI_MMry1X8)** (about 93 min)
 
 > **TL;DR**
 > - Ecash is a bearer note signed by a mint. Every time a note goes back to the mint it is swapped for a fresh one, so the mint can’t follow the money. That is where the privacy comes from.
@@ -19,42 +19,42 @@ Recording: about 93 minutes. The YouTube link will be added here once it is up.
 <details>
 <summary>Chapters (times taken from the transcript, may be slightly off)</summary>
 
-- 00:00 Welcome: Fedimint vs PayJoin and Silent Payments
-- 03:02 Double spending without a blockchain: the mint
-- 05:04 Coin, token or note?
-- 06:00 Where the privacy comes from
-- 07:02 Bitcoin, Lightning, ecash: the stack
-- 09:03 Minting, melting and the trade-offs
-- 11:01 Ecash as pocket money
-- 12:04 Eric: the carbon paper envelope (blind signatures)
-- 15:00 A bearer note, like a paper check
-- 17:00 From one mint to a federation of guardians
-- 18:00 More than ecash: modules, group wallets, a federated Nostr account
-- 20:04 Cashu vs Fedimint
-- 21:08 The Lightning gateway
-- 23:00 Q&A: what stops a gateway from running off?
-- 26:00 A community custody platform, and modules built with AI agents
-- 28:05 Why trust a threshold, not one person
-- 30:06 Q&A: which federation should I join?
-- 33:00 Obi: don’t put all your eggs in one basket
-- 37:06 How receiving a tip joins you to a federation
-- 39:01 10 and 13 guardian federations: uptime from home servers
-- 42:00 Q&A: how do I know a federation is trustworthy?
-- 44:03 Obi: why Fedi exists, four kinds of custody
-- 48:01 Privacy is not a nice to have: lessons from running an exchange
-- 49:01 The US financial privacy survey
-- 53:01 Inside the Fedi app: money, chat, mini apps
-- 1:00:00 Solving internet first: community Wi-Fi in Kibera
-- 1:03:01 What is protected, and what you trust
-- 1:04:01 Communities using Fedimint around the world
-- 1:06:00 Manifold: bring your own guardians
-- 1:08:00 Fedi verified guardians and peer badges
-- 1:13:00 Federation ambassadors and swapping a guardian
-- 1:14:07 What’s next: a network of trust
-- 1:19:01 Q&A: what if a government demands KYC?
-- 1:25:00 Build your own Fedimint wallet with AI and the SDK
-- 1:27:00 Q&A: post-quantum and Fedimint
-- 1:32:03 Wrap-up and next session
+- [00:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=0s) Welcome: Fedimint vs PayJoin and Silent Payments
+- [03:02](https://www.youtube.com/watch?v=PtI_MMry1X8&t=182s) Double spending without a blockchain: the mint
+- [05:04](https://www.youtube.com/watch?v=PtI_MMry1X8&t=304s) Coin, token or note?
+- [06:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=360s) Where the privacy comes from
+- [07:02](https://www.youtube.com/watch?v=PtI_MMry1X8&t=422s) Bitcoin, Lightning, ecash: the stack
+- [09:03](https://www.youtube.com/watch?v=PtI_MMry1X8&t=543s) Minting, melting and the trade-offs
+- [11:01](https://www.youtube.com/watch?v=PtI_MMry1X8&t=661s) Ecash as pocket money
+- [12:04](https://www.youtube.com/watch?v=PtI_MMry1X8&t=724s) Eric: the carbon paper envelope (blind signatures)
+- [15:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=900s) A bearer note, like a paper check
+- [17:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=1020s) From one mint to a federation of guardians
+- [18:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=1080s) More than ecash: modules, group wallets, a federated Nostr account
+- [20:04](https://www.youtube.com/watch?v=PtI_MMry1X8&t=1204s) Cashu vs Fedimint
+- [21:08](https://www.youtube.com/watch?v=PtI_MMry1X8&t=1268s) The Lightning gateway
+- [23:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=1380s) Q&A: what stops a gateway from running off?
+- [26:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=1560s) A community custody platform, and modules built with AI agents
+- [28:05](https://www.youtube.com/watch?v=PtI_MMry1X8&t=1685s) Why trust a threshold, not one person
+- [30:06](https://www.youtube.com/watch?v=PtI_MMry1X8&t=1806s) Q&A: which federation should I join?
+- [33:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=1980s) Obi: don’t put all your eggs in one basket
+- [37:06](https://www.youtube.com/watch?v=PtI_MMry1X8&t=2226s) How receiving a tip joins you to a federation
+- [39:01](https://www.youtube.com/watch?v=PtI_MMry1X8&t=2341s) 10 and 13 guardian federations: uptime from home servers
+- [42:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=2520s) Q&A: how do I know a federation is trustworthy?
+- [44:03](https://www.youtube.com/watch?v=PtI_MMry1X8&t=2643s) Obi: why Fedi exists, four kinds of custody
+- [48:01](https://www.youtube.com/watch?v=PtI_MMry1X8&t=2881s) Privacy is not a nice to have: lessons from running an exchange
+- [49:01](https://www.youtube.com/watch?v=PtI_MMry1X8&t=2941s) The US financial privacy survey
+- [53:01](https://www.youtube.com/watch?v=PtI_MMry1X8&t=3181s) Inside the Fedi app: money, chat, mini apps
+- [1:00:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=3600s) Solving internet first: community Wi-Fi in Kibera
+- [1:03:01](https://www.youtube.com/watch?v=PtI_MMry1X8&t=3781s) What is protected, and what you trust
+- [1:04:01](https://www.youtube.com/watch?v=PtI_MMry1X8&t=3841s) Communities using Fedimint around the world
+- [1:06:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=3960s) Manifold: bring your own guardians
+- [1:08:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=4080s) Fedi verified guardians and peer badges
+- [1:13:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=4380s) Federation ambassadors and swapping a guardian
+- [1:14:07](https://www.youtube.com/watch?v=PtI_MMry1X8&t=4447s) What’s next: a network of trust
+- [1:19:01](https://www.youtube.com/watch?v=PtI_MMry1X8&t=4741s) Q&A: what if a government demands KYC?
+- [1:25:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=5100s) Build your own Fedimint wallet with AI and the SDK
+- [1:27:00](https://www.youtube.com/watch?v=PtI_MMry1X8&t=5220s) Q&A: post-quantum and Fedimint
+- [1:32:03](https://www.youtube.com/watch?v=PtI_MMry1X8&t=5523s) Wrap-up and next session
 
 </details>
 
