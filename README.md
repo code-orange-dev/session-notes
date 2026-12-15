@@ -11,7 +11,7 @@ Free to read, share and reuse (CC0).
 Every session, grouped by series like a playlist, newest first. The same playlists are on the website: https://codeorange.dev/session-notes
 
 - [Decoding Bitcoin](#decoding-bitcoin) (5 sessions)
-- [Privacy Track](#privacy-track) (4 sessions)
+- [Privacy Track](#privacy-track) (5 sessions)
 - [Code Review Club](#code-review-club) (3 sessions)
 - [Hands-on workshops](#hands-on-workshops) (4 sessions)
 - [AI & vibe coding](#ai--vibe-coding) (2 sessions)
@@ -35,6 +35,7 @@ PayJoin, Silent Payments and the rest of Bitcoin privacy, every 1st and 3rd Tues
 
 | # | Date | Session | Topic |
 |---|---|---|---|
+| 5 | 15 Dec 2026 | [Privacy Track](2026/2026-12-15-privacy-track-fedimint.md) | Fedimint with Fedi: ecash, guardians and community custody |
 | 4 | 1 Dec 2026 | [Privacy Track](2026/2026-12-01-privacy-track-silent-payments-part-2.md) | Silent Payments part 2: indexers, scanners and how your wallet finds its bitcoin |
 | 3 | 17 Nov 2026 | [Privacy Track](2026/2026-11-17-privacy-track-silent-payments.md) | Silent Payments: one address, no reuse |
 | 2 | 20 Oct 2026 | [Privacy Track](2026/2026-10-20-privacy-track.md) | PayJoin v2, tested live |
