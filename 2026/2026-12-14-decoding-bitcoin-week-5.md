@@ -6,9 +6,9 @@
 **Series:** Decoding Bitcoin, a free 10-week study cohort (every Monday until 18 January 2027)  
 **Read on the website:** https://codeorange.dev/session-notes/2026-12-14-decoding-bitcoin-week-5
 
-![Decoding Bitcoin week 5: fees, coin selection, RBF and a regtest lab](img/2026-12-14-decoding-bitcoin-week-5.jpg)
+[![Watch the recording: Decoding Bitcoin week 5](img/2026-12-14-decoding-bitcoin-week-5.jpg)](https://www.youtube.com/watch?v=bwoP5_TqHLY)
 
-The recording (about 79 min) goes up on YouTube shortly.
+▶ **[Watch the full recording on YouTube](https://www.youtube.com/watch?v=bwoP5_TqHLY)** (about 79 min)
 
 > **TL;DR**
 > - A transaction has **no fee field**. The fee is inputs minus outputs, so a missing change output becomes the miner's tip.
@@ -17,39 +17,39 @@ The recording (about 79 min) goes up on YouTube shortly.
 > - Stuck payment? The **sender** can replace it with a higher fee (RBF). The **receiver** can spend it with a high-fee child (CPFP). We did an RBF live in Sparrow and watched mempool.space mark the old one as replaced.
 
 <details>
-<summary>Chapters (timings from the transcript, may be slightly off)</summary>
+<summary>Jump to a chapter (timings from the transcript, may be slightly off)</summary>
 
-- 00:00 Q1: where is the fee? Inputs minus outputs
-- 01:53 The 291 BTC fee, and do miners ever give one back?
-- 05:45 Q2: weight units and virtual bytes
-- 07:51 Why witness bytes get a discount
-- 09:01 Can a node delete old witness data?
-- 12:17 SegWit as a soft fork: more room per block
-- 14:15 The plan for today
-- 16:08 Q3: how a wallet picks UTXOs
-- 18:32 Sparrow demo: choosing your own coins
-- 19:50 What goes wrong: many small coins, high fees
-- 20:59 Dust attacks: a few sats that link your coins
-- 22:33 Address poisoning: the test payment trap
-- 26:00 One wallet, many addresses, many UTXOs
-- 32:15 Labels: keep KYC and non-KYC coins apart
-- 33:48 Andy: a second account in Sparrow
-- 36:13 Is an account real? Derivation paths
-- 38:52 Self Custody Academy
-- 40:37 Sparrow flags a possible dust attack
-- 42:50 Q4: what is dust, and why nodes don't relay it
-- 45:40 Q5: RBF and CPFP
-- 49:01 Who can bump the fee: sender or receiver?
-- 52:52 Live: bumping a fee with RBF in Sparrow
-- 55:35 How does the mempool know it is a replacement?
-- 58:35 Q6: what drives the fee market
-- 59:49 Alex: RBF is mempool policy, not consensus
-- 1:01:41 Exercises: bitcoin-cli on regtest
-- 1:05:04 Why 101 blocks? Coinbase maturity
-- 1:08:02 Why the balance is 50
-- 1:09:16 Sending 1 BTC to Alice and mining a block
-- 1:12:30 Next: Fedimint with Obi and Eric, Agentic Engineering
-- 1:16:15 Wrap-up
+- [00:00](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=0s) Q1: where is the fee? Inputs minus outputs
+- [01:53](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=113s) The 291 BTC fee, and do miners ever give one back?
+- [05:45](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=345s) Q2: weight units and virtual bytes
+- [07:51](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=471s) Why witness bytes get a discount
+- [09:01](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=541s) Can a node delete old witness data?
+- [12:17](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=737s) SegWit as a soft fork: more room per block
+- [14:15](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=855s) The plan for today
+- [16:08](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=968s) Q3: how a wallet picks UTXOs
+- [18:32](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=1112s) Sparrow demo: choosing your own coins
+- [19:50](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=1190s) What goes wrong: many small coins, high fees
+- [20:59](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=1259s) Dust attacks: a few sats that link your coins
+- [22:33](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=1353s) Address poisoning: the test payment trap
+- [26:00](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=1560s) One wallet, many addresses, many UTXOs
+- [32:15](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=1935s) Labels: keep KYC and non-KYC coins apart
+- [33:48](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=2028s) Andy: a second account in Sparrow
+- [36:13](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=2173s) Is an account real? Derivation paths
+- [38:52](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=2332s) Self Custody Academy
+- [40:37](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=2437s) Sparrow flags a possible dust attack
+- [42:50](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=2570s) Q4: what is dust, and why nodes don't relay it
+- [45:40](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=2740s) Q5: RBF and CPFP
+- [49:01](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=2941s) Who can bump the fee: sender or receiver?
+- [52:52](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=3172s) Live: bumping a fee with RBF in Sparrow
+- [55:35](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=3335s) How does the mempool know it is a replacement?
+- [58:35](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=3515s) Q6: what drives the fee market
+- [59:49](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=3589s) Alex: RBF is mempool policy, not consensus
+- [1:01:41](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=3701s) Exercises: bitcoin-cli on regtest
+- [1:05:04](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=3904s) Why 101 blocks? Coinbase maturity
+- [1:08:02](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=4082s) Why the balance is 50
+- [1:09:16](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=4156s) Sending 1 BTC to Alice and mining a block
+- [1:12:30](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=4350s) Next: Fedimint with Obi and Eric, Agentic Engineering
+- [1:16:15](https://www.youtube.com/watch?v=bwoP5_TqHLY&t=4575s) Wrap-up
 
 </details>
 
