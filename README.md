@@ -14,7 +14,7 @@ Every session, grouped by series like a playlist, newest first. The same playlis
 - [Privacy Track](#privacy-track) (5 sessions)
 - [Code Review Club](#code-review-club) (3 sessions)
 - [Hands-on workshops](#hands-on-workshops) (4 sessions)
-- [AI & vibe coding](#ai--vibe-coding) (2 sessions)
+- [AI & vibe coding](#ai--vibe-coding) (3 sessions)
 - [Bitcoin Reading Club](#bitcoin-reading-club) (1 session)
 
 ### Decoding Bitcoin
@@ -68,6 +68,7 @@ Building with AI agents: vibe coding, agentic engineering and agents that pay in
 
 | # | Date | Session | Topic |
 |---|---|---|---|
+| 3 | 16 Dec 2026 | [Agentic Engineering & Vibe Coding Workshop](2026/2026-12-16-agentic-engineering.md) | Omarchy: the Linux setup built for AI agents |
 | 2 | 18 Nov 2026 | [Agentic Engineering & Vibe Coding Workshop](2026/2026-11-18-agentic-engineering.md) | AI agents that pay in Bitcoin |
 | 1 | 21 Oct 2026 | [Agentic Engineering & Coding Workshop](2026/2026-10-21-agentic-engineering.md) | Agentic engineering and vibe coding |
 
