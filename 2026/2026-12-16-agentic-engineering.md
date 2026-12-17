@@ -5,9 +5,9 @@
 **Host:** [keypleb](https://x.com/keypleb), with guest [Otis](https://x.com/otis5d) ([otis5d.xyz](https://otis5d.xyz))  
 **Read on the website:** https://codeorange.dev/session-notes/2026-12-16-agentic-engineering
 
-[![Omarchy: the Linux setup built for AI agents](img/2026-12-16-agentic-engineering.jpg)](https://codeorange.dev/session-notes/2026-12-16-agentic-engineering)
+[![Watch the recording: Omarchy: the Linux setup built for AI agents](img/2026-12-16-agentic-engineering.jpg)](https://www.youtube.com/watch?v=gafPm5CTXNY)
 
-**Recording:** coming to YouTube shortly. This page gets the link and clickable chapters as soon as it is up.
+**Recording:** https://youtu.be/gafPm5CTXNY
 
 > **TL;DR**
 > - **Omarchy is not an AI.** It is a ready-made Linux setup (Arch Linux, the Hyprland desktop, developer tools and AI agents) that installs in one go. The agent works inside it.
@@ -104,51 +104,51 @@ Otis spoke from memory for 85 minutes. We checked what he said against public so
 <details>
 <summary>Chapters (times from the transcript, may be slightly off)</summary>
 
-- 0:00 Chatbot, AI agent, operating system: three different things
-- 0:51 The stack: hardware, operating system, apps
-- 1:30 The four layers of Omarchy
-- 2:43 Why learn this, and the homework: try.omarchy.org
-- 3:28 Omarchy running on an Umbrel Home
-- 4:20 Otis: why this is about the future
-- 6:06 Play the long game: you win however the world goes
-- 7:27 If the world goes bad: surveillance is the default
-- 8:16 If the world goes well: typing, clicking, tapping, talking
-- 9:13 Fighting the computer, or a computer with no rules
-- 10:48 AI is removing the downsides of Linux
-- 12:36 The usual Linux benefits are the cherries on top
-- 15:00 Day to day it is subtle: privacy and small annoyances
-- 18:06 Open source outran Microsoft before: .NET, Apache and PHP
-- 19:45 The Tesla that stepped aside
-- 22:42 Why Omarchy and not Ubuntu or Mint
-- 25:06 Q&A: how do I use this to run a business?
-- 26:04 Q&A: can I take part in Omarchy with my AI?
-- 28:49 Business answer: stay on the bleeding edge
-- 33:52 MySpace and Facebook: who can fix their own stack
-- 35:49 xQc builds a game live with Codex
-- 37:52 Q&A: should I buy a cheap ThinkPad?
-- 38:51 Ben Thompson's Raspberry Pi setup (Stratechery)
-- 40:45 3D printing: agents reach the physical world
-- 42:30 Q&A: do most apps run on Omarchy? ArtCraft
-- 45:00 Why the inflection point is now
-- 46:26 Nothing to buy, nothing to sell
-- 49:58 Q&A: are you on Omarchy every day?
-- 51:54 The honest part: more time fixing things
-- 54:10 try.omarchy.org: run it like an app first
-- 56:04 A Nostr relay, Blossom and Buzz on one machine
-- 57:12 Self-hosting business apps with Docker and Tailscale
-- 58:35 Q&A: how do I move my customisations? chezmoi
-- 60:53 A self-hosted Git forge with Forgejo
-- 63:37 A few kilobytes that make any computer yours
-- 65:36 No lock-in, Hyprland and the foundation
-- 68:48 Q&A: Bitcoin node and Lightning on Omarchy?
-- 70:50 Cloudflare Tunnel instead of an open port
-- 73:26 Skip your own Lightning, start with a Nostr relay
-- 78:13 herdr: many agents in one terminal
-- 80:24 Hypr Computer: agents with a screen of their own
-- 83:06 The agentic economy and Bitcoin
-- 85:56 Paul Graham: live in the future
-- 87:15 Wrap-up and homework
-- 88:20 Bonus tip: OpenCode has free models
+- [0:00](https://www.youtube.com/watch?v=gafPm5CTXNY&t=0s) Chatbot, AI agent, operating system: three different things
+- [0:51](https://www.youtube.com/watch?v=gafPm5CTXNY&t=51s) The stack: hardware, operating system, apps
+- [1:30](https://www.youtube.com/watch?v=gafPm5CTXNY&t=90s) The four layers of Omarchy
+- [2:43](https://www.youtube.com/watch?v=gafPm5CTXNY&t=163s) Why learn this, and the homework: try.omarchy.org
+- [3:28](https://www.youtube.com/watch?v=gafPm5CTXNY&t=208s) Omarchy running on an Umbrel Home
+- [4:20](https://www.youtube.com/watch?v=gafPm5CTXNY&t=260s) Otis: why this is about the future
+- [6:06](https://www.youtube.com/watch?v=gafPm5CTXNY&t=366s) Play the long game: you win however the world goes
+- [7:27](https://www.youtube.com/watch?v=gafPm5CTXNY&t=447s) If the world goes bad: surveillance is the default
+- [8:16](https://www.youtube.com/watch?v=gafPm5CTXNY&t=496s) If the world goes well: typing, clicking, tapping, talking
+- [9:13](https://www.youtube.com/watch?v=gafPm5CTXNY&t=553s) Fighting the computer, or a computer with no rules
+- [10:48](https://www.youtube.com/watch?v=gafPm5CTXNY&t=648s) AI is removing the downsides of Linux
+- [12:36](https://www.youtube.com/watch?v=gafPm5CTXNY&t=756s) The usual Linux benefits are the cherries on top
+- [15:00](https://www.youtube.com/watch?v=gafPm5CTXNY&t=900s) Day to day it is subtle: privacy and small annoyances
+- [18:06](https://www.youtube.com/watch?v=gafPm5CTXNY&t=1086s) Open source outran Microsoft before: .NET, Apache and PHP
+- [19:45](https://www.youtube.com/watch?v=gafPm5CTXNY&t=1185s) The Tesla that stepped aside
+- [22:42](https://www.youtube.com/watch?v=gafPm5CTXNY&t=1362s) Why Omarchy and not Ubuntu or Mint
+- [25:06](https://www.youtube.com/watch?v=gafPm5CTXNY&t=1506s) Q&A: how do I use this to run a business?
+- [26:04](https://www.youtube.com/watch?v=gafPm5CTXNY&t=1564s) Q&A: can I take part in Omarchy with my AI?
+- [28:49](https://www.youtube.com/watch?v=gafPm5CTXNY&t=1729s) Business answer: stay on the bleeding edge
+- [33:52](https://www.youtube.com/watch?v=gafPm5CTXNY&t=2032s) MySpace and Facebook: who can fix their own stack
+- [35:49](https://www.youtube.com/watch?v=gafPm5CTXNY&t=2149s) xQc builds a game live with Codex
+- [37:52](https://www.youtube.com/watch?v=gafPm5CTXNY&t=2272s) Q&A: should I buy a cheap ThinkPad?
+- [38:51](https://www.youtube.com/watch?v=gafPm5CTXNY&t=2331s) Ben Thompson's Raspberry Pi setup (Stratechery)
+- [40:45](https://www.youtube.com/watch?v=gafPm5CTXNY&t=2445s) 3D printing: agents reach the physical world
+- [42:30](https://www.youtube.com/watch?v=gafPm5CTXNY&t=2550s) Q&A: do most apps run on Omarchy? ArtCraft
+- [45:00](https://www.youtube.com/watch?v=gafPm5CTXNY&t=2700s) Why the inflection point is now
+- [46:26](https://www.youtube.com/watch?v=gafPm5CTXNY&t=2786s) Nothing to buy, nothing to sell
+- [49:58](https://www.youtube.com/watch?v=gafPm5CTXNY&t=2998s) Q&A: are you on Omarchy every day?
+- [51:54](https://www.youtube.com/watch?v=gafPm5CTXNY&t=3114s) The honest part: more time fixing things
+- [54:10](https://www.youtube.com/watch?v=gafPm5CTXNY&t=3250s) try.omarchy.org: run it like an app first
+- [56:04](https://www.youtube.com/watch?v=gafPm5CTXNY&t=3364s) A Nostr relay, Blossom and Buzz on one machine
+- [57:12](https://www.youtube.com/watch?v=gafPm5CTXNY&t=3432s) Self-hosting business apps with Docker and Tailscale
+- [58:35](https://www.youtube.com/watch?v=gafPm5CTXNY&t=3515s) Q&A: how do I move my customisations? chezmoi
+- [60:53](https://www.youtube.com/watch?v=gafPm5CTXNY&t=3653s) A self-hosted Git forge with Forgejo
+- [63:37](https://www.youtube.com/watch?v=gafPm5CTXNY&t=3817s) A few kilobytes that make any computer yours
+- [65:36](https://www.youtube.com/watch?v=gafPm5CTXNY&t=3936s) No lock-in, Hyprland and the foundation
+- [68:48](https://www.youtube.com/watch?v=gafPm5CTXNY&t=4128s) Q&A: Bitcoin node and Lightning on Omarchy?
+- [70:50](https://www.youtube.com/watch?v=gafPm5CTXNY&t=4250s) Cloudflare Tunnel instead of an open port
+- [73:26](https://www.youtube.com/watch?v=gafPm5CTXNY&t=4406s) Skip your own Lightning, start with a Nostr relay
+- [78:13](https://www.youtube.com/watch?v=gafPm5CTXNY&t=4693s) herdr: many agents in one terminal
+- [80:24](https://www.youtube.com/watch?v=gafPm5CTXNY&t=4824s) Hypr Computer: agents with a screen of their own
+- [83:06](https://www.youtube.com/watch?v=gafPm5CTXNY&t=4986s) The agentic economy and Bitcoin
+- [85:56](https://www.youtube.com/watch?v=gafPm5CTXNY&t=5156s) Paul Graham: live in the future
+- [87:15](https://www.youtube.com/watch?v=gafPm5CTXNY&t=5235s) Wrap-up and homework
+- [88:20](https://www.youtube.com/watch?v=gafPm5CTXNY&t=5300s) Bonus tip: OpenCode has free models
 
 </details>
 
