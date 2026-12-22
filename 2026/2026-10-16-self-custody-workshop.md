@@ -3,7 +3,7 @@
 **Date:** Friday 16 October 2026, 07:00 UTC
 **Where:** Code Orange Dev School Discord
 **Host:** Andy
-**Series:** Self-Custody Workshops (every 3rd Friday of the month)
+**Series:** Self-Custody Workshops (every 2nd and 4th Friday of the month)
 **Read on the website:** https://codeorange.dev/session-notes/2026-10-16-self-custody-workshop
 
 [![Watch the recording: Build a multi-vendor multisig, Self-Custody Workshop](img/2026-10-16-self-custody-workshop.jpg)](https://www.youtube.com/watch?v=mKleeG4x-Ug)
