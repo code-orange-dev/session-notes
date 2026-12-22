@@ -4,7 +4,7 @@
 **Where:** Code Orange Dev School Discord  
 **Host:** Andy ([@andywong311](https://x.com/andywong311))  
 **Guests:** Marco Giorgetti ([@midimarcus](https://x.com/midimarcus)), advisor and CMO, and Riccardo Biffi ([@RiccardoBiffi91](https://x.com/RiccardoBiffi91)), lead developer, of [BitVault](https://www.bitvault.sv)  
-**Series:** Self-Custody Workshops (every 3rd Friday of the month)  
+**Series:** Self-Custody Workshops (every 2nd and 4th Friday of the month)  
 **Read on the website:** https://codeorange.dev/session-notes/2026-12-18-self-custody-workshop  
 **On GitHub:** https://github.com/code-orange-dev/session-notes/blob/main/2026/2026-12-18-self-custody-workshop.md
 
@@ -191,7 +191,7 @@ Straight from the recording. Times come from the transcript and may be a few sec
 
 Also on the call: why a published multisig spread over three continents can't be checked by a thief, while a time delay can be once a vault has spent; BitVault working with other wallet builders on a standard for portable multisig and miniscript backups; and the plan to publish the cosigner's code so you can run your own.
 
-**Next:** Self-Custody Workshop on Friday 15 January 2027 on Discord (every 3rd Friday). Andy plans a hands-on multisig session with BitVault in the coming months. Before that: [Decoding Bitcoin](https://codeorange.dev/decoding-bitcoin) on Monday.
+**Next:** Self-Custody Workshop on Friday 8 January 2027, 3 PM WITA (07:00 UTC) on Discord, then every 2nd and 4th Friday. Andy plans a hands-on multisig session with BitVault in the coming months. Before that: [Decoding Bitcoin](https://codeorange.dev/decoding-bitcoin) on Monday.
 
 Previous Self-Custody Workshop: [Build a multi-vendor multisig](2026-10-16-self-custody-workshop.md)
 
