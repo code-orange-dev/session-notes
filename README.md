@@ -10,7 +10,7 @@ Free to read, share and reuse (CC0).
 
 Every session, grouped by series like a playlist, newest first. The same playlists are on the website: https://codeorange.dev/session-notes
 
-- [Decoding Bitcoin](#decoding-bitcoin) (5 sessions)
+- [Decoding Bitcoin](#decoding-bitcoin) (6 sessions)
 - [Privacy Track](#privacy-track) (5 sessions)
 - [Code Review Club](#code-review-club) (3 sessions)
 - [Hands-on workshops](#hands-on-workshops) (5 sessions)
@@ -23,6 +23,7 @@ Our 10-week cohort through the Bitcoin protocol. One recap every Monday, week by
 
 | # | Date | Session | Topic |
 |---|---|---|---|
+| 6 | 21 Dec 2026 | [Decoding Bitcoin, week 6](2026/2026-12-21-decoding-bitcoin-week-6.md) | Sighash flags, nonce reuse, SegWit and the amount, reading P2PK and P2PKH by hand |
 | 5 | 14 Dec 2026 | [Decoding Bitcoin, week 5](2026/2026-12-14-decoding-bitcoin-week-5.md) | Fees, coin selection, dust, RBF and CPFP, and a regtest lab |
 | 4 | 7 Dec 2026 | [Decoding Bitcoin, week 4](2026/2026-12-07-decoding-bitcoin-week-4.md) | Inside a transaction: little-endian, SegWit, timelocks, fees |
 | 3 | 30 Nov 2026 | [Decoding Bitcoin, week 3](2026/2026-11-30-decoding-bitcoin-week-3.md) | How a transaction lives: mempool, fees, reorgs |
