@@ -80,5 +80,5 @@ Slow reading of the classics, starting with the whitepaper, line by line. On the
 
 | # | Date | Session | Topic |
 |---|---|---|---|
-| 2 | 23 Dec 2026 | [Bitcoin Reading Club](2026/2026-12-23-bitcoin-reading-club.md) | The whitepaper introduction, sentence by sentence |
+| 2 | 23 Dec 2026 | [Bitcoin Reading Club](2026/2026-12-23-bitcoin-reading-club.md) | The Bitcoin White Paper by Satoshi Nakamoto |
 | 1 | 28 Oct 2026 | [Bitcoin Reading Club](2026/2026-10-28-bitcoin-reading-club.md) | The whitepaper abstract, line by line |

@@ -1,4 +1,4 @@
-# Bitcoin Reading Club: The Whitepaper Introduction, Sentence by Sentence
+# Bitcoin Reading Club: The Bitcoin White Paper by Satoshi Nakamoto
 
 **Date:** Wednesday 23 December 2026, 11:00 UTC (7pm UTC+8)  
 **Where:** Code Orange Dev School Discord  
