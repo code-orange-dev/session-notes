@@ -15,7 +15,7 @@ Every session, grouped by series like a playlist, newest first. The same playlis
 - [Code Review Club](#code-review-club) (3 sessions)
 - [Hands-on workshops](#hands-on-workshops) (5 sessions)
 - [AI & vibe coding](#ai--vibe-coding) (3 sessions)
-- [Bitcoin Reading Club](#bitcoin-reading-club) (1 session)
+- [Bitcoin Reading Club](#bitcoin-reading-club) (2 sessions)
 
 ### Decoding Bitcoin
 
@@ -80,4 +80,5 @@ Slow reading of the classics, starting with the whitepaper, line by line. On the
 
 | # | Date | Session | Topic |
 |---|---|---|---|
+| 2 | 23 Dec 2026 | [Bitcoin Reading Club](2026/2026-12-23-bitcoin-reading-club.md) | The whitepaper introduction, sentence by sentence |
 | 1 | 28 Oct 2026 | [Bitcoin Reading Club](2026/2026-10-28-bitcoin-reading-club.md) | The whitepaper abstract, line by line |
