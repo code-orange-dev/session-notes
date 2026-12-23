@@ -6,9 +6,10 @@
 **Series:** Bitcoin Reading Club (moving to every two weeks)  
 **Read on the website:** https://codeorange.dev/session-notes/2026-12-23-bitcoin-reading-club
 
-[![Bitcoin Reading Club: the whitepaper introduction](img/2026-12-23-bitcoin-reading-club.jpg)](https://codeorange.dev/session-notes/2026-12-23-bitcoin-reading-club)
+[![Watch the recording: The Bitcoin White Paper by Satoshi Nakamoto](img/2026-12-23-bitcoin-reading-club-video.jpg)](https://www.youtube.com/watch?v=G9QTjm1mBZk)
 
-<!-- video -->
+▶ **[Watch the full recording on YouTube](https://www.youtube.com/watch?v=G9QTjm1mBZk)** (about 86 min)
+
 > **TL;DR**
 > - The introduction describes one problem: **paying online needs a trusted third party**, and that party can always reverse the payment.
 > - Reversible payments have a cost. Someone has to judge disputes, so fees go up, tiny payments stop making sense, and shops ask for more information than they need.
@@ -16,28 +17,28 @@
 > - Satoshi’s answer is **proof instead of trust**: nodes put payments in time order with proof of work, which is safe while honest nodes hold most of the computing power.
 
 <details>
-<summary>Chapters (may be a few seconds off)</summary>
+<summary>Jump to a chapter (timings may be a few seconds off)</summary>
 
-- 00:00 Welcome and what Code Orange does
-- 01:52 Code Review Club becomes Product Review Club
-- 07:41 How we read: one sentence each
-- 09:08 Sentence 1: trusted third parties
-- 11:06 Sentence 2: the weakness of trust, and value as communication
-- 16:27 Does Nostr solve the same problem for messages?
-- 20:21 Sentence 3: why banks cannot avoid disputes
-- 27:11 Sentence 4: the cost of mediation
-- 32:31 Devil's advocate: chargebacks protect buyers
-- 37:55 Comparing with cash
-- 40:19 Sentences 5 and 6: trust spreads, shops ask for more
-- 44:55 Sentence 7: fraud as a cost of business
-- 46:58 Sentence 8: physical cash works, online cash did not exist
-- 48:34 Why did Satoshi write "cash"?
-- 54:33 Why "system" and not "network" or "protocol"?
-- 1:00:16 Sentence 9: cryptographic proof instead of trust
-- 1:02:53 Sentence 10: protecting sellers and buyers
-- 1:05:04 Sentence 11: double spending and the timestamp server
-- 1:20:04 Sentence 12: honest nodes and CPU power
-- 1:24:32 Wrap-up and what's next
+- [00:00](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=0s) Welcome and what Code Orange does
+- [01:52](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=112s) Code Review Club becomes Product Review Club
+- [07:41](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=461s) How we read: one sentence each
+- [09:08](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=548s) Sentence 1: trusted third parties
+- [11:06](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=666s) Sentence 2: the weakness of trust, and value as communication
+- [16:27](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=987s) Does Nostr solve the same problem for messages?
+- [20:21](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=1221s) Sentence 3: why banks cannot avoid disputes
+- [27:11](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=1631s) Sentence 4: the cost of mediation
+- [32:31](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=1951s) Devil's advocate: chargebacks protect buyers
+- [37:55](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=2275s) Comparing with cash
+- [40:19](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=2419s) Sentences 5 and 6: trust spreads, shops ask for more
+- [44:55](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=2695s) Sentence 7: fraud as a cost of business
+- [46:58](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=2818s) Sentence 8: physical cash works, online cash did not exist
+- [48:34](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=2914s) Why did Satoshi write "cash"?
+- [54:33](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=3273s) Why "system" and not "network" or "protocol"?
+- [1:00:16](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=3616s) Sentence 9: cryptographic proof instead of trust
+- [1:02:53](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=3773s) Sentence 10: protecting sellers and buyers
+- [1:05:04](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=3904s) Sentence 11: double spending and the timestamp server
+- [1:20:04](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=4804s) Sentence 12: honest nodes and CPU power
+- [1:24:32](https://www.youtube.com/watch?v=G9QTjm1mBZk&t=5072s) Wrap-up and what's next
 
 </details>
 
